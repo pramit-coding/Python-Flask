@@ -1,0 +1,57 @@
+<html>
+    <head>
+        <meta charset="UTP-8">
+        <meta name="viewport" content="width=device-width, initial=scale=1.0">
+        <title>Welcome</title>
+        <style>
+            *{
+                margin:0;
+                padding:0;
+                box-sizing:border-box;
+            }
+
+            body {
+                font-family:sans-serif, Arial;
+                background-color: white;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                margin: 0;
+            }
+
+            .container{
+                background-color: white;
+                padding: 20px;
+                border-radius: 8px;
+                box-shadow:0 4px 10px rgba(0,0,0,0.1);
+                width: 100%;
+                max-width: 400px;
+            }
+
+            h1{
+                text-align: center;
+                margin-bottom: 20px;
+                color: #333;
+            }
+
+            a{
+                color: blue;
+                text-decoration: none;
+                text-align: center;
+                margin-top: 10px;
+            }
+
+            a:hover{
+                text-decoration: underline;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Welcome!</h1>
+            <p>You have succesfully logged in.</p>
+            <a href="{{url_for('success')}}">Proceed to Sucess Page</a>
+        </div>
+    </body>
+</html>
